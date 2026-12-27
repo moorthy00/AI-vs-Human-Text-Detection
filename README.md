@@ -1,5 +1,7 @@
 # AI vs Human Text Detection
 
+![CI](https://github.com/moorthy00/AI-vs-Human-Text-Detection/actions/workflows/ci.yml/badge.svg)
+
 Jupyter notebook project for classifying text as AI-generated or human-written, using sentence-level and article-level datasets included in this repository.
 
 ## Contents
